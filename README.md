@@ -80,7 +80,7 @@ Currently heads-down on **AI**, **CN**, **INFOSEC**, **SQL** and everything Seme
 | **19** | [infosec-modulo](https://github.com/MuhammadAhmadHamim/infosec-modulo) | Semester 4 - Information Security, where every cipher is just a wrap around. |
 | **20** | [snitch](https://github.com/MuhammadAhmadHamim/snitch) | A personal finance tracker built for irregular student income.|
 | **21** | [packet-land](https://github.com/MuhammadAhmadHamim/packet-land) | Semester 4 - CN summit. network-strategy game across an attackable Internet. |
-| **22** | [rootCause](https://github.com/MuhammadAhmadHamim/rootCause) | Semester 4 - AI acme. crop disease expert-system, forward-chaining & SAT solver. |
+| **22** | [rootCause](https://github.com/MuhammadAhmadHamim/rootCause) | Semester 4 - AI acme. crop disease expert system with forward-chaining & SAT. |
 </div>
 
 ---
