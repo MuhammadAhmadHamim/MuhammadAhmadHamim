@@ -60,14 +60,14 @@ Currently heads-down on **AI**, **CN**, **INFOSEC**, **SQL** and everything Seme
 | Chapter | Repo | What It Represents |
 |:---:|:---|:---|
 | **01** | [Tic-Tac-Toe](https://github.com/MuhammadAhmadHamim/Tic-Tac-Toe) | The origin. First project. First compile. Where it all began. |
-| **02** | [cpp-core-foundations](https://github.com/MuhammadAhmadHamim/cpp-core-foundations) | Semester 1 in full — Hello World to pointers, memory and beyond. |
-| **03** | [java-oop-blueprint](https://github.com/MuhammadAhmadHamim/java-oop-blueprint) | Semester 2 — 7 OOP projects, the four pillars, built in Java. |
+| **02** | [cpp-core-foundations](https://github.com/MuhammadAhmadHamim/cpp-core-foundations) | Semester 1 in full - Hello World to pointers, memory and beyond. |
+| **03** | [java-oop-blueprint](https://github.com/MuhammadAhmadHamim/java-oop-blueprint) | Semester 2 - 7 OOP projects, the four pillars, built in Java. |
 | **04** | [Hospital-Management-System-HMS-](https://github.com/MuhammadAhmadHamim/Hospital-Management-System-HMS-) | The Semester 2 capstone. JavaFX, full CRUD, real architecture. |
-| **05** | [sql-data-intelligence](https://github.com/MuhammadAhmadHamim/sql-data-intelligence) | Semester 3 & 4 — SQL fundamentals to certifications, actively growing. | 
-| **06** | [dsa-master-vault](https://github.com/MuhammadAhmadHamim/dsa-master-vault) | Semester 3 — DSA in C++. 38 LeetCode problems. 27 at 100% runtime. |
+| **05** | [sql-data-intelligence](https://github.com/MuhammadAhmadHamim/sql-data-intelligence) | Semester 3 & 4 - SQL fundamentals to certifications, actively growing. | 
+| **06** | [dsa-master-vault](https://github.com/MuhammadAhmadHamim/dsa-master-vault) | Semester 3 - DSA in C++. 38 LeetCode problems. 27 at 100% runtime. |
 | **07** | [n8n-ShortsStoryBot](https://github.com/MuhammadAhmadHamim/n8n-ShortsStoryBot) | Story of How a Student Built a YT Automation Empire in 12hrs. |
 | **08** | [student-performance-predictor](https://github.com/MuhammadAhmadHamim/student-performance-predictor) | Turning raw data into insights and a predictive model. |
-| **09** | [rozn](https://github.com/MuhammadAhmadHamim/rozn) | rozn — روزن — a local offline coding assistant. The crack of light in your code.|
+| **09** | [rozn](https://github.com/MuhammadAhmadHamim/rozn) | rozn - روزن - a local offline coding assistant. The crack of light in your code.|
 | **10** | [trivia-pulse](https://github.com/MuhammadAhmadHamim/trivia-pulse) | Daily fact generator rendering terminal-style SVG cards for GitHub profiles.|
 | **11** | [match-kernel](https://github.com/MuhammadAhmadHamim/match-kernel) | Semester 3 - DS mountaintop. backend-driven, REST APIs, real-time frontend. |
 | **12** | [charter](https://github.com/MuhammadAhmadHamim/charter) | Semester 3 - DBS zenith. Oracle SQL & APEX, RBAC, hierarchy and analytics. |
