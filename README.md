@@ -81,6 +81,7 @@ Currently heads-down on **AI**, **CN**, **INFOSEC**, **SQL** and everything Seme
 | **20** | [snitch](https://github.com/MuhammadAhmadHamim/snitch) | A personal finance tracker built for irregular student income.|
 | **21** | [packet-land](https://github.com/MuhammadAhmadHamim/packet-land) | Semester 4 - CN summit. network-strategy game across an attackable Internet. |
 | **22** | [rootCause](https://github.com/MuhammadAhmadHamim/rootCause) | Semester 4 - AI acme. crop disease expert system, forward-chaining & SAT. |
+| **23** | [civic-lens](https://github.com/MuhammadAhmadHamim/civic-lens) | Semester 4 - DBS crest. Report it. Assign it. Resolve it. Verify it. |
 </div>
 
 ---
